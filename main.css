@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+}
+
+body {
+    background-color: #dbdbdb;
+}
+
+form {
+    background-color: #fa5252;
+    padding: 24px 0;
+    text-align: center;
+}
+
+input, button {
+    padding: 8px;
+}
+
+button {
+    background-color: #940000;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+}
+
+h2 {
+    padding: 6px 0;
+}
+
+ul {
+    padding-top: 6px;
+    list-style-type: disc;
+}
+
+ul li {
+    padding: 4px 0;
+    margin-left: 700px;
+    list-style-type: disc;
+}
+
+li p {
+    cursor: pointer;
+}
+
+.concluida {
+    text-decoration: line-through;
+}
